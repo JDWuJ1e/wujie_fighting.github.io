@@ -1,0 +1,63 @@
+# 根目录位于 source 文件夹
+about:
+  enable: true
+  banner_img: /img/default.png        # 关于页的背景图
+  banner_img_height: 60
+  banner_mask_alpha: 0.3
+  avatar: /img/avatar.png             # 作者头像
+  name: "Fluid"
+  intro: "An elegant theme for Hexo"  # 简介
+  # 更多图标可从 https://hexo.fluid-dev.com/docs/icon/ 查找
+  # `class` 代表图标的 css class；添加 `qrcode` 后，图标变为悬浮二维码
+  icons:
+    - { class: "iconfont icon-github-fill", link: "https://github.com", tip: "GitHub" }
+    - { class: "iconfont icon-douban-fill", link: "https://douban.com", tip: "豆瓣" }
+    - { class: "iconfont icon-wechat-fill", qrcode: "/img/favicon.png" }
+    # 根目录位于 source 文件夹
+# 网站图标 (浏览器标签页)
+favicon: /images/logo.png
+# 苹果设备图标
+apple_touch_icon: /images/logo.png
+# 标签页标题分隔符
+tab_title_separator: " - "
+navbar:
+  # 导航栏左侧标题
+  blog_title: "五节的Blog~"
+  # 导航菜单
+  menu:
+    - { key: "home", link: "/", icon: "iconfont icon-home-fill" }
+    - { key: "archive", link: "/archives/", icon: "iconfont icon-archive-fill" }
+    - { key: "category", link: "/categories/", icon: "iconfont icon-category-fill" }
+    - { key: "tag", link: "/tags/", icon: "iconfont icon-tags-fill" }
+    - { key: "about", link: "/about/", icon: "iconfont Police-Officer" }
+  
+index:
+  # 首页 Banner 图片
+    banner_img: /img/banner.gif
+    banner_img_height: 100
+  # Banner 遮罩透明度
+    banner_mask_alpha: 0.3
+  # 首页副标题
+    slogan:
+      enable: true
+      text: "记录我的学习历程😄" # 为空则使用默认值 (原配置文件的副标题文本)
+  # 自动截取文章摘要
+    auto_excerpt:
+      enable: true
+  # 文章元信息显示
+    post_meta:
+      date: true
+      category: true
+      tag: true
+footer:
+  # 页脚内容（支持 HTML）
+  content: '
+    <a href="https://hexo.io" target="_blank">Hexo</a> |
+    <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank">Fluid</a>'
+    # 访问统计
+  statistics:
+    enable: true
+    source: "busuanzi"  # 可选：busuanzi / leancloud
+    
+local_search:
+  enable: true
